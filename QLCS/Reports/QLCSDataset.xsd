@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="QLCSDataset" targetNamespace="http://tempuri.org/QLCSDataset.xsd" xmlns:mstns="http://tempuri.org/QLCSDataset.xsd" xmlns="http://tempuri.org/QLCSDataset.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="QLCSDataset" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="QLCSDataset" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="QLCSDataset">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ThongKeDoanhThuDataTable" msprop:Generator_RowClassName="ThongKeDoanhThuDataTableRow" msprop:Generator_RowEvHandlerName="ThongKeDoanhThuDataTableRowChangeEventHandler" msprop:Generator_RowDeletedName="ThongKeDoanhThuDataTableRowDeleted" msprop:Generator_RowDeletingName="ThongKeDoanhThuDataTableRowDeleting" msprop:Generator_RowEvArgName="ThongKeDoanhThuDataTableRowChangeEvent" msprop:Generator_TablePropName="ThongKeDoanhThuDataTable" msprop:Generator_RowChangedName="ThongKeDoanhThuDataTableRowChanged" msprop:Generator_UserTableName="ThongKeDoanhThuDataTable" msprop:Generator_RowChangingName="ThongKeDoanhThuDataTableRowChanging" msprop:Generator_TableClassName="ThongKeDoanhThuDataTableDataTable" msprop:Generator_TableVarName="tableThongKeDoanhThuDataTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ShowId" msprop:Generator_UserColumnName="ShowId" msprop:Generator_ColumnPropNameInTable="ShowIdColumn" msprop:Generator_ColumnPropNameInRow="ShowId" msprop:Generator_ColumnVarNameInTable="columnShowId" type="xs:string" />
+              <xs:element name="TenShow" msprop:Generator_UserColumnName="TenShow" msprop:Generator_ColumnPropNameInTable="TenShowColumn" msprop:Generator_ColumnPropNameInRow="TenShow" msprop:Generator_ColumnVarNameInTable="columnTenShow" type="xs:string" minOccurs="0" />
+              <xs:element name="NgayDien" msprop:Generator_UserColumnName="NgayDien" msprop:Generator_ColumnPropNameInTable="NgayDienColumn" msprop:Generator_ColumnPropNameInRow="NgayDien" msprop:Generator_ColumnVarNameInTable="columnNgayDien" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="GiaVe" msprop:Generator_UserColumnName="GiaVe" msprop:Generator_ColumnPropNameInTable="GiaVeColumn" msprop:Generator_ColumnPropNameInRow="GiaVe" msprop:Generator_ColumnVarNameInTable="columnGiaVe" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SoLuong" msprop:Generator_UserColumnName="SoLuong" msprop:Generator_ColumnPropNameInTable="SoLuongColumn" msprop:Generator_ColumnPropNameInRow="SoLuong" msprop:Generator_ColumnVarNameInTable="columnSoLuong" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TongTien" msprop:Generator_UserColumnName="TongTien" msprop:Generator_ColumnPropNameInTable="TongTienColumn" msprop:Generator_ColumnPropNameInRow="TongTien" msprop:Generator_ColumnVarNameInTable="columnTongTien" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DoanhThuCaSi" msprop:Generator_RowEvHandlerName="DoanhThuCaSiRowChangeEventHandler" msprop:Generator_RowDeletedName="DoanhThuCaSiRowDeleted" msprop:Generator_RowDeletingName="DoanhThuCaSiRowDeleting" msprop:Generator_RowEvArgName="DoanhThuCaSiRowChangeEvent" msprop:Generator_TablePropName="DoanhThuCaSi" msprop:Generator_RowChangedName="DoanhThuCaSiRowChanged" msprop:Generator_RowChangingName="DoanhThuCaSiRowChanging" msprop:Generator_TableClassName="DoanhThuCaSiDataTable" msprop:Generator_RowClassName="DoanhThuCaSiRow" msprop:Generator_TableVarName="tableDoanhThuCaSi" msprop:Generator_UserTableName="DoanhThuCaSi">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CaSiId" msprop:Generator_ColumnPropNameInRow="CaSiId" msprop:Generator_ColumnPropNameInTable="CaSiIdColumn" msprop:Generator_ColumnVarNameInTable="columnCaSiId" msprop:Generator_UserColumnName="CaSiId" type="xs:string" minOccurs="0" />
+              <xs:element name="TenCS" msprop:Generator_ColumnPropNameInRow="TenCS" msprop:Generator_ColumnPropNameInTable="TenCSColumn" msprop:Generator_ColumnVarNameInTable="columnTenCS" msprop:Generator_UserColumnName="TenCS" type="xs:string" minOccurs="0" />
+              <xs:element name="SoShow" msprop:Generator_ColumnPropNameInRow="SoShow" msprop:Generator_ColumnPropNameInTable="SoShowColumn" msprop:Generator_ColumnVarNameInTable="columnSoShow" msprop:Generator_UserColumnName="SoShow" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CatXe" msprop:Generator_ColumnPropNameInRow="CatXe" msprop:Generator_ColumnPropNameInTable="CatXeColumn" msprop:Generator_ColumnVarNameInTable="columnCatXe" msprop:Generator_UserColumnName="CatXe" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TongDoanhThu" msprop:Generator_ColumnPropNameInRow="TongDoanhThu" msprop:Generator_ColumnPropNameInTable="TongDoanhThuColumn" msprop:Generator_ColumnVarNameInTable="columnTongDoanhThu" msprop:Generator_UserColumnName="TongDoanhThu" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:ThongKeDoanhThuDataTable" />
+      <xs:field xpath="mstns:ShowId" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
